@@ -1,4 +1,4 @@
-import { roll, getDevices } from "../utils.js";
+import { roll, getDevices } from "https://ninety-eight.vercel.app/utils.js";
 
 const { isDesktop, isMobile } = getDevices();
 
@@ -28,14 +28,14 @@ if (isDesktop) {
   const brand_stripe_rev = gsap.to(".brand_stripe_rev", {
     y: "-100%",
     repeat: -1,
-    duration: 20,
+    duration: 40,
     ease: "none",
   });
 
   const brand_stripe = gsap.to(".brand_stripe", {
     y: "100%",
     repeat: -1,
-    duration: 20,
+    duration: 40,
     ease: "none",
   });
 
@@ -52,14 +52,14 @@ if (isDesktop) {
   gsap.to(".brand_stripe_rev", {
     x: "-100%",
     repeat: -1,
-    duration: 30,
+    duration: 50,
     ease: "none",
   });
 
   gsap.to(".brand_stripe", {
     x: "100%",
     repeat: -1,
-    duration: 30,
+    duration: 50,
     ease: "none",
   });
 }
